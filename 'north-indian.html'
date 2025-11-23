@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>North Indian</title>
+</head>
+<body>
+    <h1>Welcome to North Indian Page</h1>
+    <p>This is the North Indian food section.</p>
+
+    <a href="index.html">Back to Home</a>
+    <!-- North Indian Recipes -->
+    <h3>North Indian Dishes</h3>
+    <div class="recipes" id="northIndian">
+      <div class="recipe-card">
+        <img src="gobi.jpg" alt="Aloo gobi" height="80" width="80">
+        <div class="recipe-info">
+          <h4>Aloo gobi</h4>
+           <h2>Ingredients:</h2>
+  <p>Potatoes, cauliflower, onion, tomato, garlic, ginger, turmeric, cumin, garam masala, salt, oil,
+     cilantro.</p>
+
+  <h2>Steps:</h2>
+  <ol>
+    <li>Heat oil and fry onion, garlic, and ginger.</li>
+    <li>Add tomato and spices; cook to make sauce.</li>
+    <li>Add potatoes and cauliflower; mix well.</li>
+    <li>Cover, cook till soft, garnish with cilantro, and serve!</li>
+  </ol>
+        </div>
+        <div class="recipes" id="northIndian">
+      <div class="recipe-card">
+        <img src="panner.jgp.webp" alt="panner butter Masala" height="80" width="80">
+        <div class="recipe-info">
+          <h4>panner butter Masala</h4>
+          <h2>Ingredients:</h2>
+          <ul>
+  <li>Paneer</li>
+  <li>Butter</li>
+  <li>Onion</li>
+  <li>Tomato</li>
+  <li>Cashews</li>
+  <li>Ginger-garlic paste</li>
+  <li>Chilli powder</li>
+  <li>Turmeric</li>
+  <li>Garam masala</li>
+  <li>Kasuri methi</li>
+  <li>Cream</li>
+  <li>Salt</li>
+</ul>
+ <h2>Steps:</h2>
+<ol>
+  <li>Heat butter and oil.</li>
+  <li>Add onion and sauté.</li>
+  <li>Add ginger-garlic paste.</li>
+  <li>Add tomato puree.</li>
+  <li>Add spices and salt.</li>
+  <li>Add cashew paste.</li>
+  <li>Add water and cook gravy.</li>
+  <li>Add paneer cubes.</li>
+  <li>Add cream and kasuri methi.</li>
+  <li>Mix and serve hot.</li>
+</ol>
+<div class="recipes" id="northIndian">
+      <div class="recipe-card">
+        <img src="butterchicken.jpg" alt="butterchicken" height="80" width="80">
+        <div class="recipe-info">
+          <h4>butterchicken</h4>
+          <h2>Ingredients:</h2>
+          <p>
+        To make butter chicken, you need chicken, butter, onions, tomatoes, ginger-garlic paste,
+        cream, curd, red chili powder, turmeric, garam masala, coriander powder, kasuri methi,
+        oil, and salt.
+    </p>
+    <h2>Simple Steps</h2>
+
+    <p>
+        1. Marinate chicken with curd, red chili powder, turmeric, and salt.<br>
+        2. Cook the chicken in a little oil.<br>
+        3. Cook onions, tomatoes, and ginger-garlic paste, then blend into a paste.<br>
+        4. Heat butter, add the paste and chicken.<br>
+        5. Add garam masala, coriander powder, kasuri methi, and cream.<br>
+        6. Cook for a few minutes and serve hot.
+    </p>
+    ecipes" id="northIndian">
+      <div class="recipe-card">
+        <img src="Bhindi.jpg" alt="Bhindi masala" height="80" width="80">
+        <div class="recipe-info">
+          <h4>Bhindi masala</h4>
+          <h2>Ingredients:</h2>
+          <p>
+        To make Bhindi Masala, you need okra (bhindi), onions, tomatoes, green chilies, 
+        ginger-garlic paste, turmeric powder, red chili powder, coriander powder, garam masala, 
+        oil, and salt.
+    </p>
+    <h2>steps:</h2>
+    <h2>Simple Steps</h2>
+
+    <p>
+        1. Wash and cut the bhindi.<br>
+        2. Heat oil and cook onions until golden.<br>
+        3. Add ginger-garlic paste and green chilies, cook 1 minute.<br>
+        4. Add tomatoes and spices, cook until soft.<br>
+        5. Add bhindi and cook until tender.<br>
+        6. Add garam masala, mix, and serve hot.
+    </p>
+
+
+
+</body>
+</html>

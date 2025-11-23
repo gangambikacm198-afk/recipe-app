@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#f57c00">
+  <head>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .recipes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .recipe-card{
+      background: white;
+      border: 2px solid #ff9900;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .recipe-card img{
+      border-radius: 8px;
+    }
+  </style>
+</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder cookBook</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fffaf0;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+  /* Navigation bar styling */
+    nav {
+      background-color: #ffab91;
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #8b2f00;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 18px;
+      padding: 8px 12px;
+      border-radius: 5px;
+    }
+    nav a:hover {
+      background-color: #ff7043;
+      color: white;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    input[type="text"] {
+      width: 70%;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 15px;
+      font-size: 16px;
+      background-color: #ff7043;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    h2 {
+      color: #d46a00;
+      margin-top: 30px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      background-color: #fff3e0;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍽 COOKBOOK RECIPE FINDER APP</h1>
+    <p>Search and explore South Indian, North Indian, and Chinese meals!</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="south.html">South Indian</a>
+    <a href="north.html">North Indian</a>
+    <a href="chines.html">Chinese</a>
+  </nav>
+
+  <div class="container">
+    <input type="text" id="search" placeholder="Search for a recipe...">
+    <button onclick="searchRecipe()">Search</button>
+
+    <h2 id="south">South Indian</h2>
+    <ul id="southList">
+      <li>Idli Sambar</li>
+      <li>Masala Dosa</li>
+      <li>Vada</li>
+      <li>puri masala</li>
+      <li>vegetable biriyani</li>
+    </ul>
+
+    <h2 id="north">North Indian</h2>
+    <ul id="northList">
+      <li>Butter Chicken</li>
+      <li>Paneer Butter Masala</li>
+      <li>Aloo gobi</li>
+      <li>Bhindi masala</li>
+    
+    </ul>
+
+    <h2 id="chinese">Chinese</h2>
+    <ul id="chineseList">
+      <li>Veg Fried Rice</li>
+      <li>sweet corn soup </li>
+      <li>Manchurian</li>
+      <li>Noodles</li>
+      
+    </ul>
+  </div>
+
+  <script>
+    function searchRecipe() {
+      const input = document.getElementById('search').value.toLowerCase();
+      const lists = ['southList', 'northList', 'chineseList'];
+
+      lists.forEach(listId => {
+        const recipes = document.querySelectorAll('#' + listId + ' li');
+        recipes.forEach(recipe => {
+          if (recipe.textContent.toLowerCase().includes(input)) {
+            recipe.style.display = 'block';
+          } else {
+            recipe.style.display = 'none';
+          }
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>South Indian Dishes</title>
+
+  <style>
+    :root {
+      --card-border: #c7b299;
+      --container-border: #a67c52;
+      --bg: #fffdf5;
+      --accent: #8b4e2a;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 20px;
+      background: #f7f5f1;
+      color: #222;
+    }
+
+    h2 { margin-bottom: 10px; color: #333; }
+
+    #south {
+      border: 3px solid var(--container-border);
+      padding: 18px;
+      border-radius: 12px;
+      background: white;
+    }
+
+    .recipes {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .recipe-card {
+      border: 2px solid var(--card-border);
+      background: var(--bg);
+      padding: 14px;
+      border-radius: 10px;
+      width: calc(33% - 12px);
+      box-sizing: border-box;
+      min-width: 220px;
+    }
+
+    @media (max-width: 900px) {
+      .recipe-card { width: calc(50% - 12px); }
+    }
+    @media (max-width: 520px) {
+      .recipe-card { width: 100%; }
+    }
+
+    .thumb {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border: 2px solid #bfa78a;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: #eee;
+    }
+
+    .recipe-card h3 {
+      margin: 6px 0;
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+
+    .recipe-card p {
+      margin: 6px 0 10px 0;
+      line-height: 1.35;
+      font-size: 0.95rem;
+    }
+
+    .recipe-card ol { margin: 8px 0 0 18px; }
+  </style>
+</head>
+
+<body>
+
+  <h2>South Indian Dishes</h2>
+
+  <div id="south">
+    <div class="recipes">
+
+      <!-- Idli Sambar -->
+      <div class="recipe-card">
+        <img class="thumb" src="idli.jpg" alt="Idli Sambar">
+        <h3>Idli Sambar</h3>
+        <p><strong>Ingredients:</strong> Idli batter, toor dal, onion, tomato, tamarind, sambar powder, mustard seeds, curry leaves, oil, salt.</p>
+        <ol>
+          <li>Steam idlis until soft and fluffy.</li>
+          <li>Cook dal and mash.</li>
+          <li>Prepare sambar with vegetables, tamarind & spices.</li>
+          <li>Serve hot with idlis and chutney.</li>
+        </ol>
+      </div>
+
+      <!-- Masala Dosa -->
+      <div class="recipe-card">
+        <img class="thumb" src="dosa.jpg" alt="Masala Dosa">
+        <h3>Masala Dosa</h3>
+        <p><strong>Ingredients:</strong> Dosa batter, potatoes, onion, mustard seeds, turmeric, curry leaves, green chilies, oil, salt.</p>
+        <ol>
+          <li>Prepare potato masala filling.</li>
+          <li>Spread batter thin on a hot tawa.</li>
+          <li>Add filling and fold dosa.</li>
+          <li>Serve with chutney and sambar.</li>
+        </ol>
+      </div>
+
+      <!-- Medu Vada -->
+      <div class="recipe-card">
+        <img class="thumb" src="vada.jpg" alt="Medu Vada">
+        <h3>Medu Vada</h3>
+        <p><strong>Ingredients:</strong> Urad dal, ginger, curry leaves, green chilies, black pepper, oil, salt.</p>
+        <ol>
+          <li>Soak and grind dal to fluffy batter.</li>
+          <li>Mix spices and shape into vadas.</li>
+          <li>Deep fry until golden and crispy.</li>
+          <li>Serve with sambar and coconut chutney.</li>
+        </ol>
+      </div>
+
+      <!-- Poori Masala -->
+      <div class="recipe-card">
+        <img class="thumb" src="puri.jpg" alt="Poori Masala">
+        <h3>Poori Masala</h3>
+        <p><strong>Ingredients:</strong> Wheat flour, potatoes, onion, turmeric, mustard seeds, curry leaves, green chili, oil, salt.</p>
+        <ol>
+          <li>Knead dough and roll into pooris.</li>
+          <li>Deep fry until puffed and golden.</li>
+          <li>Cook potato masala with spices.</li>
+          <li>Serve hot with pooris.</li>
+        </ol>
+      </div>
+
+      <!-- Vegetable Biryani -->
+      <div class="recipe-card">
+        <img class="thumb" src="biriyani.jpg" alt="Vegetable Biryani">
+        <h3>Vegetable Biryani</h3>
+        <p><strong>Ingredients:</strong> Basmati rice, mixed vegetables, onion, yogurt, biryani masala, saffron, ghee, mint, oil, salt.</p>
+        <ol>
+          <li>Sauté onions and vegetables with spices.</li>
+          <li>Parboil rice and layer with masala.</li>
+          <li>Cook on low flame (dum) for 15–20 mins.</li>
+          <li>Garnish with mint and serve.</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

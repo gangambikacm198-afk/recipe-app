@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>North Indian Dishes</title>
+
+  <style>
+    :root {
+      --card-border: #c7b299;
+      --container-border: #a67c52;
+      --bg: #fffdf5;
+      --accent: #8b4e2a;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 20px;
+      background: #f7f5f1;
+      color: #222;
+    }
+
+    h2 { margin-bottom: 10px; color: #333; }
+
+    #north {
+      border: 3px solid var(--container-border);
+      padding: 18px;
+      border-radius: 12px;
+      background: white;
+    }
+
+    .recipes {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .recipe-card {
+      border: 2px solid var(--card-border);
+      background: var(--bg);
+      padding: 14px;
+      border-radius: 10px;
+      width: calc(33% - 12px);
+      box-sizing: border-box;
+      min-width: 220px;
+    }
+
+    @media (max-width: 900px) {
+      .recipe-card { width: calc(50% - 12px); }
+    }
+    @media (max-width: 520px) {
+      .recipe-card { width: 100%; }
+    }
+
+    .recipe-card .thumb {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border: 2px solid #bfa78a;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: #eee;
+    }
+
+    .recipe-card h3 {
+      margin: 6px 0;
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+
+    .recipe-card p {
+      margin: 6px 0 10px 0;
+      line-height: 1.35;
+      font-size: 0.95rem;
+    }
+
+    .recipe-card ol { margin: 8px 0 0 18px; }
+  </style>
+</head>
+
+<body>
+
+  <h2>North Indian Dishes</h2>
+
+  <div id="north">
+    <div class="recipes">
+
+      <!-- Aloo Gobi -->
+      <div class="recipe-card">
+        <img class="thumb" src="gobi.jpg" alt="Aloo Gobi">
+        <h3>Aloo Gobi</h3>
+        <p><strong>Ingredients:</strong> Potatoes, cauliflower, onion, tomato, garlic, ginger, turmeric, cumin, coriander, garam masala, oil, salt.</p>
+        <ol>
+          <li>Sauté onion, garlic, and ginger.</li>
+          <li>Add tomato and spices; cook to form masala.</li>
+          <li>Add potatoes and cauliflower and mix well.</li>
+          <li>Cover and cook until soft; garnish and serve.</li>
+        </ol>
+      </div>
+
+      <!-- Paneer Butter Masala -->
+      <div class="recipe-card">
+        <img class="thumb" src="panner.jgp.webp" alt="Paneer Butter Masala">
+        <h3>Paneer Butter Masala</h3>
+        <p><strong>Ingredients:</strong> Paneer, tomato puree, cream, butter, onion, garlic, ginger, kasuri methi, garam masala, chili powder, oil, salt.</p>
+        <ol>
+          <li>Sauté onion, ginger & garlic; blend to paste.</li>
+          <li>Cook tomato puree with spices and butter.</li>
+          <li>Add cream and paneer cubes.</li>
+          <li>Simmer and garnish with kasuri methi.</li>
+        </ol>
+      </div>
+
+      <!-- Butter Chicken -->
+      <div class="recipe-card">
+        <img class="thumb" src="butterchicken.jpg" alt="Butter Chicken">
+        <h3>Butter Chicken</h3>
+        <p><strong>Ingredients:</strong> Chicken, yogurt, tomato puree, cream, butter, garlic, ginger, chili powder, garam masala, kasuri methi, oil, salt.</p>
+        <ol>
+          <li>Marinate chicken with yogurt and spices; cook separately.</li>
+          <li>Prepare gravy with tomato puree, butter, and spices.</li>
+          <li>Add cream and cooked chicken; simmer.</li>
+          <li>Garnish with cream and kasuri methi.</li>
+        </ol>
+      </div>
+
+      <!-- Bhindi Masala -->
+      <div class="recipe-card">
+        <img class="thumb" src="Bhindi.jpg" alt="Bhindi Masala">
+        <h3>Bhindi Masala</h3>
+        <p><strong>Ingredients:</strong> Okra (bhindi), onion, tomato, ginger, garlic, turmeric, coriander powder, cumin seeds, oil, salt.</p>
+        <ol>
+          <li>Wash and dry bhindi; sauté until non-sticky.</li>
+          <li>Sauté onion, garlic, ginger, and spices.</li>
+          <li>Add tomatoes and cook until soft.</li>
+          <li>Mix in bhindi and cook for 5–7 minutes.</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Signup</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f4f4f4;
+      margin: 0;
+    }
+    .container {
+      width: 350px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #aaa;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 5px;
+      background: green;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .toggle {
+      margin-top: 15px;
+      text-align: center;
+      color: blue;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LOGIN FORM -->
+    <div id="loginBox">
+      <h2>Login</h2>
+      <input id="loginEmail" type="email" placeholder="Email" />
+      <input id="loginPassword" type="password" placeholder="Password" />
+      <button id="loginBtn">Login</button>
+
+      <p class="toggle" onclick="showSignup()">Don't have an account? Signup</p>
+    </div>
+
+    <!-- SIGNUP FORM -->
+    <div id="signupBox" style="display: none;">
+      <h2>Create Account</h2>
+      <input id="signupEmail" type="email" placeholder="Email" />
+      <input id="signupPassword" type="password" placeholder="Password" />
+      <button id="signupBtn">Signup</button>
+
+      <p class="toggle" onclick="showLogin()">Already have an account? Login</p>
+    </div>
+
+  </div>
+
+  <script type="module">
+    // ---------------------------
+    // Firebase Imports
+    // ---------------------------
+    import { initializeApp }
+      from "https://www.gstatic.com/firebasejs/10.13.1/firebase-app.js";
+
+    import { getAuth, 
+             createUserWithEmailAndPassword,
+             signInWithEmailAndPassword }
+      from "https://www.gstatic.com/firebasejs/10.13.1/firebase-auth.js";
+
+    // ---------------------------
+    // YOUR FIREBASE CONFIG (REPLACE THIS)
+    // ---------------------------
+const firebaseConfig = {
+  apiKey: "AIzaSyCRNHO0lrbQsZQoRC2bGAuGz5eMl2h_ans",
+  authDomain: "recipe-finder-app-b8565.firebaseapp.com",
+  projectId: "recipe-finder-app-b8565",
+  storageBucket: "recipe-finder-app-b8565.firebasestorage.app",
+  messagingSenderId: "509035085580",
+  appId: "1:509035085580:web:93dbd38a1de11480ed1329",
+  measurementId: "G-PK4HTERMLW"
+};
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+
+    // ---------------------------
+    // SIGNUP FUNCTION
+    // ---------------------------
+    document.getElementById("signupBtn").addEventListener("click", () => {
+      const email = document.getElementById("signupEmail").value;
+      const password = document.getElementById("signupPassword").value;
+
+      createUserWithEmailAndPassword(auth, email, password)
+        .then(() => {
+          alert("Signup Successful!");
+          showLogin();
+        })
+        .catch((err) => alert(err.message));
+    });
+
+    // ---------------------------
+    // LOGIN FUNCTION
+    // ---------------------------
+    document.getElementById("loginBtn").addEventListener("click", () => {
+      const email = document.getElementById("loginEmail").value;
+      const password = document.getElementById("loginPassword").value;
+
+      signInWithEmailAndPassword(auth, email, password)
+        .then(() => {
+          alert("Login Successful!");
+          window.location.href = "index.html";  // redirect to main page
+        })
+        .catch((err) => alert(err.message));
+    });
+
+    // ---------------------------
+    // TOGGLE LOGIN/SIGNUP
+    // ---------------------------
+    function showSignup() {
+      document.getElementById("loginBox").style.display = "none";
+      document.getElementById("signupBox").style.display = "block";
+    }
+
+    function showLogin() {
+      document.getElementById("signupBox").style.display = "none";
+      document.getElementById("loginBox").style.display = "block";
+    }
+
+    window.showSignup = showSignup;
+    window.showLogin = showLogin;
+
+  </script>
+
+</body>
+</html>
